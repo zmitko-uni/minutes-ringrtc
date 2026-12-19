@@ -7,8 +7,6 @@
 
 #[cfg(feature = "native")]
 use std::ffi::c_void;
-#[cfg(feature = "native")]
-use std::sync::Mutex;
 use std::{
     ffi::CString,
     fmt::{Debug, Formatter},

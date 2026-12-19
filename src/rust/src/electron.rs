@@ -2518,7 +2518,8 @@ fn setVoiceProcessingEnabled(mut cx: FunctionContext) -> JsResult<JsValue> {
     Ok(cx.undefined().upcast())
 }
 
-#[allow(non_snake_case)]
+// Neon exports must return JsResult even when they cannot fail.
+#[allow(non_snake_case, clippy::unnecessary_wraps)]
 fn audioTapIsSupported(mut cx: FunctionContext) -> JsResult<JsBoolean> {
     let supported = with_call_endpoint(&mut cx, |endpoint| {
         endpoint
@@ -2530,7 +2531,8 @@ fn audioTapIsSupported(mut cx: FunctionContext) -> JsResult<JsBoolean> {
     Ok(cx.boolean(supported))
 }
 
-#[allow(non_snake_case)]
+// Neon exports must return JsResult even when they cannot fail.
+#[allow(non_snake_case, clippy::unnecessary_wraps)]
 fn audioTapVersion(mut cx: FunctionContext) -> JsResult<JsNumber> {
     Ok(cx.number(AUDIO_TAP_API_VERSION))
 }
@@ -2610,17 +2612,20 @@ fn readAudioTap(mut cx: FunctionContext) -> JsResult<JsValue> {
     Ok(result.upcast())
 }
 
-#[allow(non_snake_case)]
+// Neon exports must return JsResult even when they cannot fail.
+#[allow(non_snake_case, clippy::unnecessary_wraps)]
 fn videoTapIsSupported(mut cx: FunctionContext) -> JsResult<JsBoolean> {
     Ok(cx.boolean(true))
 }
 
-#[allow(non_snake_case)]
+// Neon exports must return JsResult even when they cannot fail.
+#[allow(non_snake_case, clippy::unnecessary_wraps)]
 fn videoTapVersion(mut cx: FunctionContext) -> JsResult<JsNumber> {
     Ok(cx.number(VIDEO_TAP_API_VERSION))
 }
 
-#[allow(non_snake_case)]
+// Neon exports must return JsResult even when they cannot fail.
+#[allow(non_snake_case, clippy::unnecessary_wraps)]
 fn startVideoTap(mut cx: FunctionContext) -> JsResult<JsValue> {
     with_call_endpoint(&mut cx, |endpoint| {
         endpoint.video_tap.start();
@@ -2628,7 +2633,8 @@ fn startVideoTap(mut cx: FunctionContext) -> JsResult<JsValue> {
     Ok(cx.undefined().upcast())
 }
 
-#[allow(non_snake_case)]
+// Neon exports must return JsResult even when they cannot fail.
+#[allow(non_snake_case, clippy::unnecessary_wraps)]
 fn stopVideoTap(mut cx: FunctionContext) -> JsResult<JsValue> {
     with_call_endpoint(&mut cx, |endpoint| endpoint.video_tap.stop());
     Ok(cx.undefined().upcast())
