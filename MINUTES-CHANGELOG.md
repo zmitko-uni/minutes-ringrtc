@@ -9,6 +9,8 @@ upstream release history remains in `CHANGELOG.md`.
 - Reach the audio tap through `CallManager::endpoint()`: upstream moved the
   peer connection factory out of the Electron `CallEndpoint`.
 - Map the new upstream `ubuntu-24.04-4-cores` CI runner label to `ubuntu-24.04`.
+- Keep the recording-tap constants out of the iOS FFI header and extract protoc
+  with 7-Zip on Windows runners.
 
 ## [2.74.0-minutes.1] - 2026-11-22
 

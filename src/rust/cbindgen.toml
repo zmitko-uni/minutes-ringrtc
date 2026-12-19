@@ -19,3 +19,7 @@ tab_width = 4
 [defines]
 "target_os=ios" = "TARGET_OS_IOS"
 "target_os=android" = "TARGET_OS_ANDROID"
+
+# Minutes: recording-tap constants are Electron-only; keep them out of the iOS FFI header.
+[export]
+exclude = ["AUDIO_TAP_SAMPLE_RATE", "AUDIO_TAP_CHANNELS", "AUDIO_TAP_API_VERSION", "VIDEO_TAP_API_VERSION"]
