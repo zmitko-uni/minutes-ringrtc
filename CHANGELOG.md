@@ -1,5 +1,62 @@
 # Changelog
 
+## v2.77.0
+
+- android: update support for per-call codec flagging
+
+- ci: add a placeholder Bump Version workflow
+
+- Bump to webrtc 8037h (webrtc 8037g → 8037h)
+  - Comment out check that doesn't compile yet.
+  - Fix null deref in TurnPort::SendTo for addresses without a TurnEntry
+
+- Refactor PeerConnection creation into core (webrtc 8037f → 8037g)
+  - Rffi: refactor PeerConnection management into RingRTC
+  - iOS: Log the error code for setActive failure
+
+## v2.76.0
+
+- WebRTC 8037f
+  - Support H265 video on iOS
+
+- Add constructor/getter functions to MRP structs
+
+- Call Sim: Fix for speech analysis
+
+- CI:
+  - add gradle and npm caches
+  - refactor rust & tools setup into action
+  - Pull clippy checks into locally-runnable script
+
+- Add desktop bridge mute state logging
+
+## v2.75.0
+
+  - Android: Support hardware H.265 video codecs
+
+  - Remove legacy bidirectional codec support
+
+  - Improve call session teardown flow
+
+  - Import RingRTCFfi internally in SignalRingRTC
+
+  - Call statistics and summary fixes
+
+  - Update to webrtc 8037e
+    - Add H265 support in RFFI and set Android H265 config
+    - Cleanup dred operations
+    - Remove legacy "bidirectional" codec support
+    - Make dred compatible with smart/partial flushing
+    - Fix Xcode 27 builds
+
+  - Call Sim: Add various tests for smart flusing and audio adaptation
+
+  - Build: Skip bundling libringrtc.a for Android
+
+  - CI: Speed up default workspace and webrtc-sys builds
+
+  - CI: Pin jobs to Ubuntu 24.04, until 26.04 support
+
 ## v2.74.0
 
 - Migrate to Swift Package Manager

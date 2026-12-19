@@ -23,8 +23,8 @@ if let webRTCXCFrameworkPath = Context.environment["RINGRTC_WEBRTC_XCFRAMEWORK"]
     binaryTargets.append(
         .binaryTarget(
             name: "WebRTC",
-            url: "https://build-artifacts.signal.org/libraries/webrtc-8037b-ios-release.xcframework.zip",
-            checksum: "8c3eddaf481469d8f05a96eec581781a41dae20883f8480a2509b4aee5d4cbfb"
+            url: "https://build-artifacts.signal.org/libraries/webrtc-8037h-ios-release.xcframework.zip",
+            checksum: "239f7500a719f50caec0ecef5420e15014a7088d81bfd4337dac58f3b02f375f"
         )
     )
 }

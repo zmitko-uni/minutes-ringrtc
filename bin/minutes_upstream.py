@@ -32,6 +32,7 @@ AUTOMATIC_JSON_CONFLICTS = {
 VERSION_LINE_RE = re.compile(r'^\s*"(?:name|version)"\s*:')
 CI_RUNNER_LABELS = {
     "ubuntu-latest-4-cores": "ubuntu-latest",
+    "ubuntu-24.04-4-cores": "ubuntu-24.04",
     "windows-latest-8-cores": "windows-latest",
     "ubuntu-24.04-arm64-4-cores": "ubuntu-24.04-arm",
 }
