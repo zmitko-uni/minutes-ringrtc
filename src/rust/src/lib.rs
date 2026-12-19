@@ -50,6 +50,7 @@ pub mod core {
     pub mod connection_fsm;
     pub mod crypto;
     pub mod endorsements;
+    pub mod endpoint;
     pub mod group_call;
     pub mod platform;
     pub mod signaling;
@@ -75,7 +76,6 @@ mod android {
     mod logging;
     mod types;
     mod webrtc_java_media_stream;
-    mod webrtc_peer_connection_factory;
 }
 
 #[cfg(any(target_os = "ios", feature = "check-all"))]
@@ -86,8 +86,6 @@ mod ios {
         pub mod call_summary;
     }
     mod call_manager;
-    mod error;
-    mod ios_media_stream;
     mod ios_platform;
 }
 
