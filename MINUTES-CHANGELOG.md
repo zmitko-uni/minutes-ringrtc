@@ -5,7 +5,10 @@ upstream release history remains in `CHANGELOG.md`.
 
 ## [Unreleased]
 
-- (add release notes)
+- Synchronize the Signal RingRTC baseline from 2.74.0 to 2.77.0 (WebRTC 8037h).
+- Reach the audio tap through `CallManager::endpoint()`: upstream moved the
+  peer connection factory out of the Electron `CallEndpoint`.
+- Map the new upstream `ubuntu-24.04-4-cores` CI runner label to `ubuntu-24.04`.
 
 ## [2.74.0-minutes.1] - 2026-11-22
 
